@@ -26,7 +26,13 @@ def home():
              <img src = "{img}" alt = "Sivaganesh" style = "width: 300px; height: 300px; border-radius: 50%">
              </div>
              </div>
-""",unsafe_allow_html=True)
+  
+  
+  
+  
+  
+  
+  """,unsafe_allow_html=True)
     st.write(f"""
               <div class = "subtitle" style = "text-align: center;">Graduated BSC CS </div>""",
              unsafe_allow_html=True
@@ -58,21 +64,57 @@ def sidebar():
             
 
         )
-    if data == "Home":
+  if data == "Home":
         home()
-        st.header("Data Scientist")
+        st.subheader(" Aspiring Data Scientist | B.Sc.Computer Science | Batch 2025")
+        st.write("Welcome to my portfolio! I am passionate about data science,"\
+                 "and building intelligent solutions to solve real-world problems.")
+        st.markdown("---")
     elif data == "About":
         home()
-        st.write("no modulation")
+        st.subheader("About my self")
+        st.write("""
+                     I am currently pursuring B.Sc. Computer Science (Batch 2025)
+                  with a  keen interest in Data science, Artificial Inteligence, 
+                  and Machine Learning.
+                     I enjoy solving problems, exploring new technologies, 
+                 and turning data into meaningful insights.
+                     My goal is to become a skilled AI Engineer / Data Scientist
+                 in a reputed MNC.
+                """)
+        st.markdown("---")
     elif data == "Education":
         home()
-        st.write("no modulation")
+        st.header("Education")
+        st.write("""
+                    B.Sc. Computer Science -Mannar Thirumalai Naicker College(2022-2025)
+                    Coursework: Python,SQL
+                 
+                    Certifications (Data Scientist),SQL Basics
+                """)
+        st.markdown("---")
     elif data == "Skills":
         home()
-        st.write("no modulation")
+        cols = st.columns(3)
+
+        with cols[0]:
+            st.subheader("Programming")
+            st.write("-Python\n- SQL\n")
+        with cols[1]:
+            st.subheader("Libraries and Tools")
+            st.write("- Pandas, Numpy, Streamlit, Jupyter Notebook")
+        with cols[2]:
+            st.subheader("Concepts")
+            st.write("-Data Cleaning & Analysis\n- Data Visualization\n-" \
+            " Dashboarding (power BI/Streamlit)")
+            st.markdown("---")
     elif data == "Projects":
         home()
-        st.write("no modulation")
+        st.header("Projects")
+        st.write("Here are some of my acadamic and Personal projects:")
+        st.subheader("Library Management")
+        st.write("Create and Interactive dashboard using streamlit for visualizing Managements")
+        st.markdown("---")
     
     
 
@@ -80,4 +122,5 @@ def sidebar():
 
 
 if __name__ == "__main__":
+
     sidebar()
