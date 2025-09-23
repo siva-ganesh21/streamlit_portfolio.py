@@ -64,7 +64,7 @@ def sidebar():
             
 
         )
-  if data == "Home":
+    if data == "Home":
         home()
         st.subheader(" Aspiring Data Scientist | B.Sc.Computer Science | Batch 2025")
         st.write("Welcome to my portfolio! I am passionate about data science,"\
@@ -124,3 +124,4 @@ def sidebar():
 if __name__ == "__main__":
 
     sidebar()
+
