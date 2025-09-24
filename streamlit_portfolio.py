@@ -61,6 +61,7 @@ def sidebar():
             data = option_menu(
             menu_title = "my portfolio",
             options = ["Home","About","Education","Skills","Projects"]
+            icons = ["bi bi-house","bi bi-file-person-fill","bi bi-journal","bi bi-pc-display","bi bi-lightbulb-fill"]
             
 
         )
@@ -124,4 +125,5 @@ def sidebar():
 if __name__ == "__main__":
 
     sidebar()
+
 
